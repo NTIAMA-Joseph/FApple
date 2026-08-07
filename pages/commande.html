@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VTBGY600Z2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VTBGY600Z2');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commander — franglish APPLE</title>
+  <meta property="og:title" content="Commander — franglish APPLE">
+  <meta property="og:description" content="Finalisez votre commande en quelques clics. Paiement à la livraison à Kinshasa.">
+  <meta property="og:image" content="https://res.cloudinary.com/cznx5kq5/image/upload/v1785276625/preview_msi7jk.jpg">
+  
+
+  <style>
+    :root {
+      --black: #050505;
+      --black-2: #111;
+      --gold: #D9A928;
+      --gold-light: #F5C542;
+      --gray: #777;
+      --line: #e9e9e9;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #fff;
+      color: #050505;
+    }
+    a { color:inherit; text-decoration:none; }
+    button, input, select, textarea { font:inherit; }
+    .container { width: min(1150px, calc(100% - 36px)); margin: auto; }
+
+    .header {
+      height: 72px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid #eee;
+    }
+    .nav {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 21px;
+      font-weight: 850;
+    }
+    .logo img { width: 30px; height: 30px; object-fit: contain; }
+    .logo span { color: var(--gold); }
+    .menu {
+      display: flex;
+      gap: 30px;
+    }
+    .menu a {
+      color: #666;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .menu a:hover { color: #111; }
+
+    .page { padding: 70px 0 100px; }
+    .heading { margin-bottom: 45px; }
+    .heading small { color: var(--gold); font-weight: 850; letter-spacing: 1.5px; }
+    .heading h1 {
+      margin: 12px 0;
+      font-size: clamp(44px, 6vw, 68px);
+      line-height: 1;
+      letter-spacing: -4px;
+    }
+    .heading p { max-width: 650px; color: #777; line-height: 1.7; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 25px;
+    }
+    .card {
+      padding: 34px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.05);
+    }
+    .card h2 { margin-bottom: 25px; }
+    .group { margin-bottom: 20px; }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 750;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 13px;
+      outline: none;
+      background: white;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(217,169,40,.10);
+    }
+    textarea { min-height: 105px; resize: vertical; }
+
+    .trade-section {
+      display: none;
+      margin: 25px 0;
+      padding: 22px;
+      border-radius: 18px;
+      background: #faf8f0;
+      border: 1px solid #eee1b7;
+    }
+    .trade-section.active { display: block; }
+    .trade-section h3 { margin-bottom: 8px; font-size: 18px; }
+    .trade-section>p {
+      margin-bottom: 20px;
+      color: #66571e;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .trade-details {
+      margin-bottom: 10px;
+      padding: 15px;
+      border-radius: 13px;
+      background: white;
+      border: 1px solid #eee1b7;
+    }
+    .trade-detail-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 7px 0;
+      font-size: 13px;
+    }
+    .trade-detail-row span { color: #777; }
+    .trade-detail-row strong { text-align: right; }
+
+    .notice {
+      margin: 25px 0;
+      padding: 18px;
+      border-radius: 16px;
+      background: #faf8f0;
+      border: 1px solid #eee1b7;
+      color: #66571e;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    button[type="submit"] {
+      width: 100%;
+      height: 58px;
+      border: none;
+      border-radius: 30px;
+      background: var(--black);
+      color: white;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .25s;
+    }
+    button[type="submit"]:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+    button[type="submit"]:disabled { opacity: .7; cursor: wait; }
+
+    .summary {
+      height: max-content;
+      position: sticky;
+      top: 100px;
+    }
+    .product {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding-bottom: 25px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid var(--line);
+    }
+    .product-image {
+      width: 95px;
+      height: 110px;
+      border-radius: 17px;
+      background: #f7f7f8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 10px;
+    }
+    .product h3 { font-size: 18px; margin-bottom: 5px; }
+    .product p { color: #777; font-size: 13px; }
+
+    .line {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .line span:first-child { color: #777; }
+    .trade-line { color: #b08a12; }
+    .total {
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 25px;
+      font-weight: 850;
+    }
+    .payment {
+      margin-top: 25px;
+      padding: 20px;
+      border-radius: 17px;
+      background: #f7f7f8;
+      color: #666;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .payment strong { color: #111; }
+
+    .success {
+      display: none;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .success-icon {
+      width: 65px;
+      height: 65px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--gold);
+      color: #111;
+      font-size: 32px;
+      font-weight: 900;
+    }
+    .success h2 { font-size: 32px; margin-bottom: 12px; }
+    .success p { color: #777; line-height: 1.7; }
+
+    @media(max-width:850px) {
+      .menu { display: none; }
+      .layout { grid-template-columns: 1fr; }
+      .summary { position: static; }
+    }
+    @media(max-width:560px) {
+      .container { width: min(100% - 28px, 1150px); }
+      .card { padding: 23px; border-radius: 22px; }
+      .heading h1 { font-size: 45px; letter-spacing: -3px; }
+      .logo { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class='logo' href='../index.html'>
+        <img src="../images/logo.png" alt="Franglish Apple logo">
+        <span>franglish</span> APPLE
+      </a>
+      <nav class="menu">
+        <a href='../index.html'>Accueil</a>
+        <a href='catalogue.html'>iPhones</a>
+        <a href='reprise.html'>Contre-valeur</a>
+        <a href='contact.html'>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="heading" id="pageHeading">
+        <small>FRANGLISH APPLE COMMANDE</small>
+        <h1>Finalisez votre commande.</h1>
+        <p>Remplissez vos informations. Nous vous contacterons ensuite pour confirmer votre commande et organiser la livraison.</p>
+      </div>
+
+      <div class="layout">
+        <!-- FORMULAIRE -->
+        <div class="card" id="formCard">
+          <h2>Informations de livraison</h2>
+          <form id="orderForm" action="https://formsubmit.co/nt.ndende@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nouvelle commande franglish APPLE">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="commande.html?success=true">
+
+            <input type="hidden" name="Produit" id="hiddenProduct">
+            <input type="hidden" name="Capacité" id="hiddenCapacity">
+            <input type="hidden" name="Quantité" id="hiddenQuantity">
+            <input type="hidden" name="Prix normal" id="hiddenOriginalPrice">
+            <input type="hidden" name="Valeur reprise" id="hiddenTradeValue">
+            <input type="hidden" name="Prix final" id="hiddenPrice">
+
+            <div id="tradeHiddenContainer"></div>
+
+            <div class="trade-section" id="tradeSection">
+              <h3>Informations de votre compensation</h3>
+              <p>Votre compensation a été prise en compte. Les informations de votre ancien iPhone seront transmises avec votre commande.</p>
+              <div class="trade-details" id="tradeDetails"></div>
+            </div>
+
+            <div class="group">
+              <label for="fullName">Nom complet *</label>
+              <input type="text" id="fullName" name="Nom complet" required placeholder="Votre nom complet">
+            </div>
+            <div class="group">
+              <label for="phone">Numéro WhatsApp / Téléphone *</label>
+              <input type="tel" id="phone" name="Téléphone" required placeholder="+243 ...">
+            </div>
+            <div class="group">
+              <label for="commune">Commune *</label>
+              <select id="commune" name="Commune" required>
+                <option value="">Choisir une commune</option>
+                <option>Gombe</option><option>Ngaliema</option><option>Lemba</option><option>Limete</option>
+                <option>Kintambo</option><option>Bandalungwa</option><option>Barumbu</option><option>Kinshasa</option>
+                <option>Kalamu</option><option>Kasa-Vubu</option><option>Lingwala</option><option>Matete</option>
+                <option>Masina</option><option>Kimbanseke</option><option>N'djili</option><option>Mont-Ngafula</option>
+                <option>Selembao</option><option>Bumbu</option><option>Makala</option><option>Ngaba</option>
+              </select>
+            </div>
+            <div class="group">
+              <label for="address">Adresse / point de repère *</label>
+              <textarea id="address" name="Adresse et point de repère" required placeholder="Ex : Avenue ..., près de ..., référence ..."></textarea>
+            </div>
+            <div class="group">
+              <label for="deliveryTime">Moment souhaité pour la livraison</label>
+              <select id="deliveryTime" name="Moment de livraison">
+                <option>Matin</option><option>Après-midi</option><option>Soir</option>
+              </select>
+            </div>
+            <div class="group">
+              <label for="message">Message supplémentaire</label>
+              <textarea id="message" name="Message client" placeholder="Une précision concernant votre commande ?"></textarea>
+            </div>
+            <div class="notice">
+              <strong>Paiement à la livraison</strong><br><br>
+              Vous recevez votre appareil, vous le vérifiez tranquillement, puis vous payez uniquement si tout correspond à votre commande.
+            </div>
+            <button type="submit" id="submitButton">Confirmer ma commande →</button>
+          </form>
+        </div>
+
+        <!-- SUCCÈS -->
+        <div class="card success" id="success">
+          <div class="success-icon">✓</div>
+          <h2>Commande reçue !</h2>
+          <p>Merci pour votre confiance.<br><br>Votre commande a bien été transmise à franglish APPLE.<br><br>Nous allons vous contacter par WhatsApp ou par téléphone au +243 821 571 098 pour confirmer la commande.</p>
+        </div>
+
+        <!-- RÉSUMÉ -->
+        <div class="card summary" id="summaryCard">
+          <h2>Votre commande</h2>
+          <div class="product">
+            <div class="product-image">
+              <img id="productImage" src="" alt="iPhone">
+            </div>
+            <div>
+              <h3 id="productName">iPhone</h3>
+              <p id="productDetails">—</p>
+            </div>
+          </div>
+          <div class="line"><span>Prix normal</span><strong id="originalPrice">$0</strong></div>
+          <div class="line"><span>Quantité</span><strong id="quantity">1</strong></div>
+          <div class="line trade-line" id="tradeLine"><span>Crédit contre-valeur</span><strong id="tradeValue">-$0</strong></div>
+          <div class="line total"><span>Total à payer</span><strong id="totalPrice">$0</strong></div>
+          <div class="payment">
+            <strong>Votre sécurité avant tout.</strong><br><br>
+            Aucun paiement en ligne. Vous payez directement à la livraison après vérification de l'appareil.
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // ---- URL PARAMS ----
+    const params = new URLSearchParams(window.location.search);
+    const product = params.get("product") || "iPhone non spécifié";
+    const capacity = params.get("capacity") || "Non spécifiée";
+    const quantity = parseInt(params.get("quantity")) || 1;
+    const originalPrice = parseFloat(params.get("originalPrice")) || 0;
+    const tradeValue = parseFloat(params.get("tradeValue")) || 0;
+    const price = parseFloat(params.get("price")) || 0;
+
+    // ---- SUCCÈS + GA4 PURCHASE EVENT ----
+    if (params.get("success") === "true") {
+      document.getElementById("formCard").style.display = "none";
+      document.getElementById("summaryCard").style.display = "none";
+      document.getElementById("pageHeading").style.display = "none";
+      document.getElementById("success").style.display = "block";
+
+      // ---- GOOGLE ANALYTICS PURCHASE EVENT ----
+      if (typeof gtag === 'function') {
+        gtag('event', 'purchase', {
+          transaction_id: 'CMD_' + new Date().getTime(),
+          value: price,
+          currency: 'USD',
+          items: [{
+            item_name: product,
+            item_variant: capacity,
+            quantity: quantity,
+            price: price
+          }]
+        });
+      }
+      window.history.replaceState({}, document.title, "commande.html");
+    }
+
+    // ---- IMAGES ----
+    const images = {
+      "iPhone XR": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993152/iphone_xr_uuy2mq.png",
+      "iPhone 11": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993175/iphone_11_g9vtgb.png",
+      "iPhone 11 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993158/iphone_11_pro_ppkjc3.png",
+      "iPhone 11 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_11_pro_max_ym4vhv.png",
+      "iPhone 12": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_fid58t.png",
+      "iPhone 12 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_12_pro_iuiyez.png",
+      "iPhone 12 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_pro_max_rqyiyk.png",
+      "iPhone 13": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_13_ffs32s.png",
+      "iPhone 13 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_13_pro_oblinh.png",
+      "iPhone 13 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993153/iphone_13_pro_max_su0azc.png",
+      "iPhone 14": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993136/iphone_14_c2wbeg.png",
+      "iPhone 14 Plus": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_14_plus_cuehql.png",
+      "iPhone 14 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_14_pro_ftanyo.png",
+      "iPhone 14 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_14_pro_max_jackct.png",
+      "iPhone 15": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993154/iphone_15_aqsctf.png",
+      "iPhone 15 Plus": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993150/iphone_15_plus_xblgog.png",
+      "iPhone 15 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993155/iphone_15_pro_f498pn.png",
+      "iPhone 15 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_15_pro_max_hjrkzx.png",
+      "iPhone 16": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993173/iphone_16_n4tpjx.png",
+      "iPhone 16 Plus": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_plus_yzzq6h.png",
+      "iPhone 16 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_pro_leyrrr.png",
+      "iPhone 16 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993175/iphone_16_pro_max_nm86vg.png",
+      "iPhone 17 Air": "https://res.cloudinary.com/cznx5kq5/image/upload/v1785413600/iphone_17_air_osyno2.png",
+      "iPhone 17 Pro": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_17_pro_kz6wqg.png",
+      "iPhone 17 Pro Max": "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993180/iphone_17_pro_max_zycojw.png"
+    };
+
+    // ---- AFFICHAGE RÉSUMÉ ----
+    document.getElementById("productName").textContent = product;
+    document.getElementById("productDetails").textContent = capacity;
+    document.getElementById("productImage").src = images[product] || "";
+    document.getElementById("originalPrice").textContent = "$" + originalPrice.toLocaleString("fr-FR");
+    document.getElementById("quantity").textContent = quantity;
+    document.getElementById("tradeValue").textContent = "-$" + tradeValue.toLocaleString("fr-FR");
+    document.getElementById("totalPrice").textContent = "$" + price.toLocaleString("fr-FR");
+
+    // ---- FORM HIDDEN ----
+    document.getElementById("hiddenProduct").value = product;
+    document.getElementById("hiddenCapacity").value = capacity;
+    document.getElementById("hiddenQuantity").value = quantity;
+    document.getElementById("hiddenOriginalPrice").value = "$" + originalPrice.toLocaleString("fr-FR");
+    document.getElementById("hiddenTradeValue").value = "-$" + tradeValue.toLocaleString("fr-FR");
+    document.getElementById("hiddenPrice").value = "$" + price.toLocaleString("fr-FR");
+
+    // ---- REPRISE : récupération des données depuis localStorage ----
+    function getStoredValue(keys) {
+      for (const key of keys) {
+        const val = localStorage.getItem(key);
+        if (val !== null && val !== "") return val;
+      }
+      return "";
+    }
+
+    let tradeData = {};
+    try {
+      const raw = localStorage.getItem("bsmartTradeData");
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.appareils && parsed.appareils.length > 0) {
+          const first = parsed.appareils[0];
+          tradeData.model = first.model || "";
+          tradeData.storage = first.storage || "";
+          tradeData.condition = "État: " + (first.screenCondition || "") + " / " + (first.backCondition || "");
+          tradeData.battery = (first.batteryOrigin || "") + " " + (first.batteryLife || "") + "%";
+          tradeData.screen = (first.screenOrigin || "") + " " + (first.screenCondition || "");
+          tradeData.body = first.backCondition || "";
+          tradeData.accessories = "Non spécifié";
+          tradeData.defects = first.blocked === "yes" ? "Bloqué" : "Aucun";
+        }
+      }
+    } catch (e) {}
+
+    if (!tradeData.model) {
+      tradeData = {
+        model: getStoredValue(["bsmartTradeModel", "tradeModel", "repriseModel"]),
+        storage: getStoredValue(["bsmartTradeStorage", "tradeStorage", "repriseStorage"]),
+        condition: getStoredValue(["bsmartTradeCondition", "tradeCondition", "repriseCondition"]),
+        battery: getStoredValue(["bsmartTradeBattery", "tradeBattery", "batteryHealth"]),
+        screen: getStoredValue(["bsmartTradeScreen", "tradeScreen", "screenCondition"]),
+        body: getStoredValue(["bsmartTradeBody", "tradeBody", "bodyCondition"]),
+        accessories: getStoredValue(["bsmartTradeAccessories", "tradeAccessories", "accessories"]),
+        defects: getStoredValue(["bsmartTradeDefects", "tradeDefects", "defects"])
+      };
+    }
+
+    // ---- AFFICHAGE DE LA SECTION REPRISE ----
+    const tradeSection = document.getElementById("tradeSection");
+    const tradeLine = document.getElementById("tradeLine");
+    const tradeDetails = document.getElementById("tradeDetails");
+
+    if (tradeValue > 0) {
+      tradeSection.classList.add("active");
+      tradeLine.style.display = "flex";
+
+      let html = "";
+      const fields = [
+        ["Modèle repris", tradeData.model],
+        ["Capacité", tradeData.storage],
+        ["État général", tradeData.condition],
+        ["Batterie", tradeData.battery],
+        ["Écran", tradeData.screen],
+        ["Châssis", tradeData.body],
+        ["Accessoires", tradeData.accessories],
+        ["Défauts", tradeData.defects]
+      ];
+      for (const [label, val] of fields) {
+        if (val && val !== "Non spécifié" && val !== "Aucun" && val !== "") {
+          html += `<div class="trade-detail-row"><span>${label}</span><strong>${val}</strong></div>`;
+        }
+      }
+      if (!html) { html = "<p>Informations de contre-valeur enregistrées.</p>"; }
+      tradeDetails.innerHTML = html;
+
+      const container = document.getElementById("tradeHiddenContainer");
+      container.innerHTML = "";
+      function addHidden(name, value) {
+        if (!value) value = "Non renseigné";
+        const input = document.createElement("input");
+        input.type = "hidden";
+        input.name = name;
+        input.value = value;
+        container.appendChild(input);
+      }
+      addHidden("Modèle repris", tradeData.model);
+      addHidden("Capacité repris", tradeData.storage);
+      addHidden("État général repris", tradeData.condition);
+      addHidden("Batterie repris", tradeData.battery);
+      addHidden("Écran repris", tradeData.screen);
+      addHidden("Châssis repris", tradeData.body);
+      addHidden("Accessoires repris", tradeData.accessories);
+      addHidden("Défauts repris", tradeData.defects);
+      addHidden("Valeur reprise estimée", "$" + tradeValue.toLocaleString("fr-FR"));
+
+    } else {
+      tradeLine.style.display = "none";
+    }
+
+    // ---- SUBMIT ----
+    const form = document.getElementById("orderForm");
+    const submitBtn = document.getElementById("submitButton");
+    form.addEventListener("submit", function () {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Envoi de la commande...";
+    });
+  </script>
+</body>
+</html>
