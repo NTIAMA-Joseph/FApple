@@ -764,7 +764,7 @@
     <div class="container footer-grid">
     <div>
       <div class="footer-logo">
-        <img src="../imaes/logo.png" alt="Franglish Apple logo">
+        <img src="../images/logo.png" alt="Franglish Apple logo">
         <span>franglish</span> APPLE
       </div>
       <p>L'iPhone que vous voulez. Au prix que vous cherchez.</p>
@@ -1023,7 +1023,10 @@ function calculatePhone(prefix=""){
   if(batteryOrigin==="changed" && face==="broken") eligible=false;
 
   if(!eligible){
-    return { value:0, eligible:false, model, storage, label:`iPhone ${model} · ${storage} Go` };
+    return {
+      value:0, eligible:false, model, storage, label:`iPhone ${model} · ${storage} Go`,
+      network, screenOrigin, screenCondition, backCondition, batteryOrigin, batteryLife, face, camera, blocked
+    };
   }
 
   let total=basePrice;
@@ -1036,7 +1039,10 @@ function calculatePhone(prefix=""){
   if(camera==="changed") total += getCameraDeduction(model);
   total = Math.max(0, total);
 
-  return { value:total, eligible:true, model, storage, label:`iPhone ${model} · ${storage} Go` };
+  return {
+    value:total, eligible:true, model, storage, label:`iPhone ${model} · ${storage} Go`,
+    network, screenOrigin, screenCondition, backCondition, batteryOrigin, batteryLife, face, camera, blocked
+  };
 }
 
 // ============================================================

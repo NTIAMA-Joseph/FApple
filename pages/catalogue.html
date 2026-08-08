@@ -498,6 +498,9 @@
     <p>Découvrez nos iPhone neufs 100% originaux. Lorsque vous utilisez la contre-valeur, les prix affichés sont automatiquement réduits de la valeur de votre ou vos appareils.</p>
   </div>
 </section>
+
+<div class="container">
+
 <div id="tradeBanner" class="trade-banner">
   <div>
     <strong id="tradeValue">$0</strong>
@@ -811,6 +814,7 @@ function filterProducts(){
 function clearTrade(){
   localStorage.removeItem("bsmartTradeIns");
   localStorage.removeItem("bsmartTradeValue");
+  localStorage.removeItem("bsmartTradeData");
   window.location.href = "catalogue.html";
 }
 
@@ -823,7 +827,13 @@ window.addEventListener("DOMContentLoaded", () => {
     document.getElementById("tradeBanner").classList.add("active");
     document.getElementById("tradeValue").textContent = "$" + tradeValue.toLocaleString();
   }
-  displayProducts(products);
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const type = urlParams.get("type");
+  if(type === "neuf") document.getElementById("conditionFilter").value = "new";
+  if(type === "occasion") document.getElementById("conditionFilter").value = "used";
+
+  filterProducts();
 });
 </script>
 </body>

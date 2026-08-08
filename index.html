@@ -270,7 +270,7 @@
 
     /* ================= SERVICES ================= */
     .trust{
-      background:linear-gradient(135deg, s#050505, #111111);
+      background:linear-gradient(135deg, #050505, #111111);
       border-top:1px solid #30250E;
       border-bottom:1px solid #30250E;
       padding:20px 0;
@@ -703,8 +703,8 @@
       <h1>En toute securitre chez nous</h1>
       <p>Rejoignez nos nombreux clients satisfaits dès aujourd'hui.</p>
       <div class="hero-buttons">
-        <a class='btn btn-primary' href='pages/catalogue.html'>Découvrir les iPhones →</a>
-        <a class='btn btn-light' href='pages/reprise.html'>Estimer mon iPhone</a>
+        <a class='btn btn-primary' href='pages/catalogue.html' onclick="gtag('event', 'click_cta', {'event_category': 'engagement', 'event_label': 'Hero - Catalogue'});">Découvrir les iPhones →</a>
+        <a class='btn btn-light' href='pages/reprise.html' onclick="gtag('event', 'click_cta', {'event_category': 'engagement', 'event_label': 'Hero - Reprise'});">Estimer mon iPhone</a>
       </div>
     </div>
     <div class="hero-visual">
@@ -722,12 +722,12 @@
 <section class="trust">
   <div class="container trust-grid">
     <div class="trust-item">
-      <div class="trust-icon"><img src="../images/livraison.png" alt="Livraison"></div>
+      <div class="trust-icon"><img src="images/livraison.png" alt="Livraison"></div>
       <strong>LIVRAISON</strong>
       <span>Partout à Kinshasa</span>
     </div>
     <div class="trust-item">
-      <div class="trust-icon"><img src="../images/paiement.png" alt="Paiement sécurisé"></div>
+      <div class="trust-icon"><img src="images/paiement.png" alt="Paiement sécurisé"></div>
       <strong>PAIEMENT SÉCURISÉ</strong>
       <span>100% sécurisé</span>
     </div>
@@ -737,7 +737,7 @@
       <span>À votre écoute</span>
     </div>
     <div class="trust-item">
-      <div class="trust-icon"><img src="../images/reprise.png" alt="Reprise iPhone"></div>
+      <div class="trust-icon"><img src="images/reprise.png" alt="Reprise iPhone"></div>
       <strong>CONTRE-VALEUR IPHONE</strong>
       <span>Valorisez votre ancien iPhone</span>
     </div>
@@ -752,7 +752,7 @@
         <div class="eyebrow">Sélection franglish APPLE</div>
         <h2 class="section-title">Les modèles du moment</h2>
       </div>
-      <a class='view-all' href='pages/catalogue.html'>Voir tout →</a>
+      <a class='view-all' href='pages/catalogue.html' onclick="gtag('event', 'click_cta', {'event_category': 'engagement', 'event_label': 'Voir tout catalogue'});">Voir tout →</a>
     </div>
     <div class="product-grid">
       <!-- iPhone 11 64 Go -->
@@ -826,7 +826,7 @@
       <div class="eyebrow">franglish APPLE Contre-valeur</div>
       <h2>Votre ancien iPhone peut financer le prochain.</h2>
       <p>Vous possédez déjà un iPhone ? Indiquez son modèle, son état et ses fonctionnalités. Obtenez une estimation et découvrez combien vous devrez ajouter pour votre prochain appareil.</p>
-      <a class='btn btn-gold' href='pages/reprise.html'>Estimer mon iPhone →</a>
+      <a class='btn btn-gold' href='pages/reprise.html' onclick="gtag('event', 'click_cta', {'event_category': 'engagement', 'event_label': 'CTA Reprise section'});">Estimer mon iPhone →</a>
     </div>
     <div class="trade-card">
       <div class="trade-card-top">
@@ -834,7 +834,7 @@
           <small>Exemple</small>
           <h3>iPhone 13 · 128 Go</h3>
         </div>
-        <img src="assets/reprise.png" alt="Reprise iPhone">
+        <img src="images/reprise.png" alt="Reprise iPhone">
       </div>
       <div class="trade-result">
         <span>Valeur estimée</span>
