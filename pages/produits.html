@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VTBGY600Z2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-VTBGY600Z2');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produit — franglish APPLE</title>
+    <meta property="og:title" content="Produit — franglish APPLE">
+    <meta property="og:description" content="Consultez les détails, la capacité et le prix de cet iPhone chez franglish APPLE.">
+    <meta property="og:image" content="https://res.cloudinary.com/cznx5kq5/image/upload/v1785276625/preview_msi7jk.jpg">
+
+
+    <style>
+        :root {
+            --black: #121428;
+            --black-2: #111;
+            --gold: #D96C24;
+            --gold-light: #F6B56A;
+            --gray: #777;
+            --line: #e9e9e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background: #fff;
+            color: #050505;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1180px, calc(100% - 36px));
+            margin: auto;
+        }
+
+        /* HEADER */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            height: 72px;
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid #eee;
+        }
+
+        .nav {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 21px;
+            font-weight: 850;
+        }
+
+        .logo img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .menu {
+            display: flex;
+            gap: 30px;
+        }
+
+        .menu a {
+            color: #666;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .menu a:hover {
+            color: #111;
+        }
+
+        /* PAGE */
+        .page {
+            padding: 65px 0 100px;
+        }
+
+        .breadcrumb {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .breadcrumb a {
+            color: var(--gold);
+        }
+
+        /* PRODUCT */
+        .product-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: start;
+        }
+
+        .product-visual {
+            min-height: 580px;
+            border-radius: 30px;
+            background: radial-gradient(circle at center, rgba(217, 169, 40, .12), transparent 55%), #f7f7f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .product-visual img {
+            width: 90%;
+            height: 520px;
+            object-fit: contain;
+        }
+
+        .product-info small {
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+        }
+
+        .product-info h1 {
+            margin: 12px 0 18px;
+            font-size: clamp(42px, 5vw, 64px);
+            line-height: 1;
+            letter-spacing: -4px;
+        }
+
+        .description {
+            max-width: 550px;
+            color: #777;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        /* PRICE */
+        .price-box {
+            margin: 25px 0 30px;
+        }
+
+        .original-price {
+            display: block;
+            color: #999;
+            font-size: 16px;
+            text-decoration: line-through;
+        }
+
+        .price {
+            color: var(--black);
+            font-size: 38px;
+            font-weight: 850;
+        }
+
+        .trade-note {
+            margin-top: 6px;
+            color: var(--gold);
+            font-size: 13px;
+            font-weight: 750;
+        }
+
+        /* QUANTITY */
+        .option {
+            margin-bottom: 23px;
+        }
+
+        .option label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 13px;
+            font-weight: 750;
+        }
+
+        .quantity {
+            display: flex;
+            align-items: center;
+            width: max-content;
+            border: 1px solid #ddd;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .quantity button {
+            width: 45px;
+            height: 45px;
+            border: none;
+            background: #f5f5f5;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .quantity span {
+            min-width: 50px;
+            text-align: center;
+            font-weight: 800;
+        }
+
+        /* SUMMARY */
+        .selection-box {
+            margin: 25px 0;
+            padding: 20px;
+            border-radius: 18px;
+            background: #f7f7f8;
+        }
+
+        .selection-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+
+        .selection-row span {
+            color: #777;
+        }
+
+        .selection-row strong {
+            text-align: right;
+        }
+
+        /* BUTTON */
+        .order-btn {
+            width: 100%;
+            height: 60px;
+            border: none;
+            border-radius: 30px;
+            background: var(--black);
+            color: white;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: .25s;
+        }
+
+        .order-btn:hover {
+            background: var(--gold);
+            color: var(--black);
+            transform: translateY(-2px);
+        }
+
+        /* INFO */
+        .delivery-info {
+            margin-top: 20px;
+            padding: 19px;
+            border-radius: 17px;
+            background: #fafafa;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .delivery-info strong {
+            color: #111;
+        }
+
+        /* MOBILE */
+        @media(max-width:850px) {
+            .menu {
+                display: none;
+            }
+
+            .product-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .product-visual {
+                min-height: 420px;
+            }
+
+            .product-visual img {
+                height: 370px;
+            }
+        }
+
+        @media(max-width:560px) {
+            .container {
+                width: min(100% - 28px, 1180px);
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .logo img {
+                width: 29px;
+                height: 29px;
+            }
+
+            .product-info h1 {
+                font-size: 45px;
+                letter-spacing: -3px;
+            }
+
+            .price {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a class='logo' href='../index.html'>
+                <img src="../images/logo.png" alt="Franglish Apple logo">
+                <span>FRANGLISH</span> APPLE
+            </a>
+            <nav class="menu">
+                <a href='../index.html'>Accueil</a>
+                <a href='catalogue.html'>iPhones</a>
+                <a href='reprise.html'>Contre-valeur</a>
+                <a href='contact.html'>Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="container">
+
+            <div class="breadcrumb">
+                <a href='catalogue.html'>iPhones</a> &nbsp; / &nbsp;
+                <span id="breadcrumbProduct">Produit</span>
+            </div>
+
+            <div class="product-layout">
+                <div class="product-visual">
+                    <img id="productImage" src="" alt="iPhone">
+                </div>
+
+                <div class="product-info">
+                    <small>franglish APPLE</small>
+                    <h1 id="productName">iPhone</h1>
+                    <p class="description" id="productDescription">Description du produit.</p>
+
+                    <div class="price-box">
+                        <span class="original-price" id="originalPrice"></span>
+                        <div class="price" id="productPrice">$0</div>
+                        <div class="trade-note" id="tradeNote"></div>
+                    </div>
+
+                    <div class="option" id="quantityOption">
+                        <label>Quantité</label>
+                        <div class="quantity">
+                            <button onclick="changeQuantity(-1)">−</button>
+                            <span id="quantity">1</span>
+                            <button onclick="changeQuantity(1)">+</button>
+                        </div>
+                    </div>
+
+                    <div class="selection-box">
+                        <div class="selection-row"><span>Modèle</span><strong id="summaryProduct">iPhone</strong></div>
+                        <div class="selection-row"><span>Capacité</span><strong id="summaryCapacity">128 Go</strong></div>
+                        <div class="selection-row" id="quantitySummaryRow"><span>Quantité</span><strong id="summaryQuantity">1</strong></div>
+                        <div class="selection-row"><span>Total</span><strong id="summaryPrice">$0</strong></div>
+                    </div>
+
+                    <button class="order-btn" id="orderButton" onclick="gtag('event', 'click_order', {'event_category': 'engagement', 'event_label': 'Commander depuis produit'});">Commander cet iPhone →</button>
+
+                    <div class="delivery-info">
+                        <strong>Paiement à la livraison</strong><br>
+                        Vous recevez votre iPhone, vous vérifiez son état et son fonctionnement, puis vous payez uniquement si tout est correct.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        /*
+==================================================
+PRODUITS (identiques à catalogue.html)
+==================================================
+*/
+
+        const products = {
+            // ==================== IPHONE XR ====================
+            "xr-64": {
+                name: "iPhone XR",
+                model: "XR",
+                storage: "64 Go",
+                price: 170,
+                condition: "new",
+                description: "L’iPhone XR est un modèle fiable et performant, idéal pour ceux qui recherchent un iPhone avec un grand écran, une bonne autonomie et une expérience fluide au quotidien.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993152/iphone_xr_uuy2mq.png"
+            },
+            "xr-128": {
+                name: "iPhone XR",
+                model: "XR",
+                storage: "128 Go",
+                price: 190,
+                condition: "new",
+                description: "L’iPhone XR offre un excellent équilibre entre performance, autonomie et confort d’utilisation. Avec 128 Go de stockage, il convient particulièrement aux utilisateurs qui souhaitent conserver davantage de photos, vidéos et applications.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993152/iphone_xr_uuy2mq.png"
+            },
+
+            // ==================== IPHONE 11 ====================
+            "11-64": {
+                name: "iPhone 11",
+                model: "11",
+                storage: "64 Go",
+                price: 220,
+                condition: "new",
+                description: "L’iPhone 11 est un excellent choix pour profiter d’un iPhone moderne, rapide et polyvalent à un prix accessible. Il offre de très bonnes performances, un appareil photo performant et une excellente autonomie.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993175/iphone_11_g9vtgb.png"
+            },
+            "11-128": {
+                name: "iPhone 11",
+                model: "11",
+                storage: "128 Go",
+                price: 235,
+                condition: "new",
+                description: "L’iPhone 11 combine performance, autonomie et qualité photo dans un smartphone très polyvalent. Sa capacité de 128 Go offre un espace confortable pour les photos, vidéos, applications et fichiers du quotidien.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993175/iphone_11_g9vtgb.png"
+            },
+            "11-pro-64": {
+                name: "iPhone 11 Pro",
+                model: "11 Pro",
+                storage: "64 Go",
+                price: 260,
+                condition: "new",
+                description: "L’iPhone 11 Pro s’adresse à ceux qui recherchent un format plus premium avec une excellente qualité d’écran, de très bonnes performances et un système photo polyvalent.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993158/iphone_11_pro_ppkjc3.png"
+            },
+            "11-pro-256": {
+                name: "iPhone 11 Pro",
+                model: "11 Pro",
+                storage: "256 Go",
+                price: 280,
+                condition: "new",
+                description: "L’iPhone 11 Pro offre une expérience premium avec de puissantes performances et une excellente qualité photo. Avec 256 Go, il est particulièrement adapté aux utilisateurs qui stockent beaucoup de photos, vidéos et applications.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993158/iphone_11_pro_ppkjc3.png"
+            },
+            "11-pro-max-64": {
+                name: "iPhone 11 Pro Max",
+                model: "11 Pro Max",
+                storage: "64 Go",
+                price: 290,
+                condition: "new",
+                description: "L’iPhone 11 Pro Max est conçu pour ceux qui veulent un grand écran, une excellente autonomie et une expérience premium.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_11_pro_max_ym4vhv.png"
+            },
+            "11-pro-max-256": {
+                name: "iPhone 11 Pro Max",
+                model: "11 Pro Max",
+                storage: "256 Go",
+                price: 310,
+                condition: "new",
+                description: "L’iPhone 11 Pro Max combine grand écran, autonomie exceptionnelle et performances premium. Sa capacité de 256 Go en fait un excellent choix pour les utilisateurs qui ont besoin de beaucoup d’espace.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_11_pro_max_ym4vhv.png"
+            },
+
+            // ==================== IPHONE 12 ====================
+            "12-64": {
+                name: "iPhone 12",
+                model: "12",
+                storage: "64 Go",
+                price: 260,
+                condition: "new",
+                description: "L’iPhone 12 propose un design moderne, de très bonnes performances et une excellente qualité d’écran. Il représente un excellent choix pour ceux qui veulent un iPhone rapide, élégant et durable.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_fid58t.png"
+            },
+            "12-128": {
+                name: "iPhone 12",
+                model: "12",
+                storage: "128 Go",
+                price: 280,
+                condition: "new",
+                description: "L’iPhone 12 offre un excellent équilibre entre performances, design moderne et qualité photo. Sa capacité de 128 Go est idéale pour une utilisation quotidienne confortable.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_fid58t.png"
+            },
+            "12-256": {
+                name: "iPhone 12",
+                model: "12",
+                storage: "256 Go",
+                price: 300,
+                condition: "new",
+                description: "L’iPhone 12 combine puissance, élégance et excellente qualité d’affichage. Avec 256 Go de stockage, il est parfaitement adapté aux utilisateurs qui conservent beaucoup de photos, vidéos et applications.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_fid58t.png"
+            },
+            "12-pro-128": {
+                name: "iPhone 12 Pro",
+                model: "12 Pro",
+                storage: "128 Go",
+                price: 350,
+                condition: "new",
+                description: "L’iPhone 12 Pro est un modèle premium qui offre une excellente qualité de fabrication, de puissantes performances et un système photo avancé.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_12_pro_iuiyez.png"
+            },
+            "12-pro-256": {
+                name: "iPhone 12 Pro",
+                model: "12 Pro",
+                storage: "256 Go",
+                price: 370,
+                condition: "new",
+                description: "L’iPhone 12 Pro offre une expérience premium avec des performances solides et un système photo très polyvalent. Sa capacité de 256 Go convient aux utilisateurs qui souhaitent beaucoup d’espace.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_12_pro_iuiyez.png"
+            },
+            "12-pro-max-128": {
+                name: "iPhone 12 Pro Max",
+                model: "12 Pro Max",
+                storage: "128 Go",
+                price: 400,
+                condition: "new",
+                description: "L’iPhone 12 Pro Max est destiné aux utilisateurs qui recherchent le grand format, de puissantes performances et une expérience photo premium.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_pro_max_rqyiyk.png"
+            },
+            "12-pro-max-256": {
+                name: "iPhone 12 Pro Max",
+                model: "12 Pro Max",
+                storage: "256 Go",
+                price: 450,
+                condition: "new",
+                description: "L’iPhone 12 Pro Max combine grand écran, puissance et expérience photo premium. Avec 256 Go, il offre un espace confortable pour les utilisateurs qui utilisent intensivement leur smartphone.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_12_pro_max_rqyiyk.png"
+            },
+
+            // ==================== IPHONE 13 ====================
+            "13-128": {
+                name: "iPhone 13",
+                model: "13",
+                storage: "128 Go",
+                price: 370,
+                condition: "new",
+                description: "L’iPhone 13 est un excellent choix pour profiter d’un smartphone moderne, rapide et équilibré. Il offre de très bonnes performances, une excellente qualité photo et une autonomie confortable.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_13_ffs32s.png"
+            },
+            "13-256": {
+                name: "iPhone 13",
+                model: "13",
+                storage: "256 Go",
+                price: 390,
+                condition: "new",
+                description: "L’iPhone 13 combine puissance, autonomie et qualité photo dans un design moderne. Sa capacité de 256 Go est idéale pour les utilisateurs qui souhaitent conserver beaucoup de photos, vidéos et applications.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_13_ffs32s.png"
+            },
+            "13-pro-128": {
+                name: "iPhone 13 Pro",
+                model: "13 Pro",
+                storage: "128 Go",
+                price: 470,
+                condition: "new",
+                description: "L’iPhone 13 Pro est un modèle premium pensé pour les utilisateurs qui recherchent de hautes performances, une excellente qualité d’écran et un système photo avancé.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_13_pro_oblinh.png"
+            },
+            "13-pro-256": {
+                name: "iPhone 13 Pro",
+                model: "13 Pro",
+                storage: "256 Go",
+                price: 500,
+                condition: "new",
+                description: "L’iPhone 13 Pro offre une expérience premium avec de puissantes performances et une excellente qualité photo. Avec 256 Go de stockage, il est particulièrement adapté aux utilisateurs qui ont besoin d’espace.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_13_pro_oblinh.png"
+            },
+            "13-pro-max-128": {
+                name: "iPhone 13 Pro Max",
+                model: "13 Pro Max",
+                storage: "128 Go",
+                price: 570,
+                condition: "new",
+                description: "L’iPhone 13 Pro Max est conçu pour ceux qui recherchent un grand écran, une excellente autonomie et des performances premium.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993153/iphone_13_pro_max_su0azc.png"
+            },
+            "13-pro-max-256": {
+                name: "iPhone 13 Pro Max",
+                model: "13 Pro Max",
+                storage: "256 Go",
+                price: 600,
+                condition: "new",
+                description: "L’iPhone 13 Pro Max offre une expérience haut de gamme avec un grand écran, une excellente autonomie et un système photo avancé.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993153/iphone_13_pro_max_su0azc.png"
+            },
+
+            // ==================== IPHONE 14 ====================
+            "14-128": {
+                name: "iPhone 14",
+                model: "14",
+                storage: "128 Go",
+                price: 470,
+                condition: "new",
+                description: "L’iPhone 14 est un excellent smartphone polyvalent qui combine design moderne, bonnes performances et qualité photo.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993136/iphone_14_c2wbeg.png"
+            },
+            "14-256": {
+                name: "iPhone 14",
+                model: "14",
+                storage: "256 Go",
+                price: 455,
+                condition: "new",
+                description: "L’iPhone 14 offre une expérience moderne, fluide et polyvalente. Avec 256 Go de stockage, il est idéal pour les utilisateurs qui prennent beaucoup de photos et de vidéos.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993136/iphone_14_c2wbeg.png"
+            },
+            "14-plus-128": {
+                name: "iPhone 14 Plus",
+                model: "14 Plus",
+                storage: "128 Go",
+                price: 500,
+                condition: "new",
+                description: "L’iPhone 14 Plus est idéal pour ceux qui souhaitent profiter d’un grand écran et d’une excellente autonomie.",
+                image: "images/iphone 14 plus.jpg"
+            },
+            "14-plus-256": {
+                name: "iPhone 14 Plus",
+                model: "14 Plus",
+                storage: "256 Go",
+                price: 480,
+                condition: "new",
+                description: "L’iPhone 14 Plus combine grand écran, excellente autonomie et espace de stockage confortable.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_14_plus_cuehql.png"
+            },
+            "14-pro-128": {
+                name: "iPhone 14 Pro",
+                model: "14 Pro",
+                storage: "128 Go",
+                price: 580,
+                condition: "new",
+                description: "L’iPhone 14 Pro représente une expérience premium avec un design haut de gamme, de puissantes performances et un système photo avancé.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_14_pro_ftanyo.png"
+            },
+            "14-pro-256": {
+                name: "iPhone 14 Pro",
+                model: "14 Pro",
+                storage: "256 Go",
+                price: 600,
+                condition: "new",
+                description: "L’iPhone 14 Pro offre des performances haut de gamme et une excellente expérience photo. Avec 256 Go, il convient parfaitement aux utilisateurs qui veulent un smartphone puissant.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_14_pro_ftanyo.png"
+            },
+            "14-pro-max-128": {
+                name: "iPhone 14 Pro Max",
+                model: "14 Pro Max",
+                storage: "128 Go",
+                price: 620,
+                condition: "new",
+                description: "L’iPhone 14 Pro Max est conçu pour ceux qui veulent le meilleur confort d’utilisation avec un grand écran, une excellente autonomie et des performances premium.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_14_pro_max_jackct.png"
+            },
+            "14-pro-max-256": {
+                name: "iPhone 14 Pro Max",
+                model: "14 Pro Max",
+                storage: "256 Go",
+                price: 650,
+                condition: "new",
+                description: "L’iPhone 14 Pro Max combine grand écran, puissance, autonomie et photographie avancée. Avec 256 Go, il offre une excellente capacité pour les utilisateurs les plus exigeants.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993138/iphone_14_pro_max_jackct.png"
+            },
+
+            // ==================== IPHONE 15 ====================
+            "15-128": {
+                name: "iPhone 15",
+                model: "15",
+                storage: "128 Go",
+                price: 590,
+                condition: "new",
+                description: "L’iPhone 15 offre un design moderne, de très bonnes performances et une excellente qualité photo. C’est un excellent choix pour ceux qui veulent un iPhone récent, polyvalent et durable.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993154/iphone_15_aqsctf.png"
+            },
+            "15-256": {
+                name: "iPhone 15",
+                model: "15",
+                storage: "256 Go",
+                price: 590,
+                condition: "new",
+                description: "L’iPhone 15 combine performances modernes, qualité photo et design élégant. Sa capacité de 256 Go est idéale pour les utilisateurs qui souhaitent beaucoup d’espace.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993154/iphone_15_aqsctf.png"
+            },
+            "15-plus-128": {
+                name: "iPhone 15 Plus",
+                model: "15 Plus",
+                storage: "128 Go",
+                price: 610,
+                condition: "new",
+                description: "L’iPhone 15 Plus est idéal pour ceux qui recherchent un grand écran, une excellente autonomie et des performances modernes.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993150/iphone_15_plus_xblgog.png"
+            },
+            "15-plus-256": {
+                name: "iPhone 15 Plus",
+                model: "15 Plus",
+                storage: "256 Go",
+                price: 635,
+                condition: "new",
+                description: "L’iPhone 15 Plus combine grand écran, autonomie et espace de stockage généreux.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993150/iphone_15_plus_xblgog.png"
+            },
+            "15-pro-128": {
+                name: "iPhone 15 Pro",
+                model: "15 Pro",
+                storage: "128 Go",
+                price: 740,
+                condition: "new",
+                description: "L’iPhone 15 Pro est un smartphone haut de gamme conçu pour les utilisateurs qui recherchent de puissantes performances, un design premium et une expérience photo avancée.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993155/iphone_15_pro_f498pn.png"
+            },
+            "15-pro-256": {
+                name: "iPhone 15 Pro",
+                model: "15 Pro",
+                storage: "256 Go",
+                price: 760,
+                condition: "new",
+                description: "L’iPhone 15 Pro offre une expérience haut de gamme avec des performances puissantes et une excellente qualité photo. Sa capacité de 256 Go est idéale pour les utilisateurs exigeants.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993155/iphone_15_pro_f498pn.png"
+            },
+            "15-pro-max-256": {
+                name: "iPhone 15 Pro Max",
+                model: "15 Pro Max",
+                storage: "256 Go",
+                price: 800,
+                condition: "new",
+                description: "L’iPhone 15 Pro Max représente le très haut de gamme avec un grand écran, de puissantes performances, une excellente autonomie et un système photo avancé.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993156/iphone_15_pro_max_hjrkzx.png"
+            },
+
+            // ==================== IPHONE 16 ====================
+            "16-128": {
+                name: "iPhone 16",
+                model: "16",
+                storage: "128 Go",
+                price: 760,
+                condition: "new",
+                description: "L’iPhone 16 offre une expérience moderne avec de puissantes performances, une excellente qualité photo et une grande polyvalence.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993173/iphone_16_n4tpjx.png"
+            },
+            "16-plus-128": {
+                name: "iPhone 16 Plus",
+                model: "16 Plus",
+                storage: "128 Go",
+                price: 840,
+                condition: "new",
+                description: "L’iPhone 16 Plus est idéal pour ceux qui veulent profiter d’un grand écran, d’une excellente autonomie et de performances modernes.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_plus_yzzq6h.png"
+            },
+            "16-plus-256": {
+                name: "iPhone 16 Plus",
+                model: "16 Plus",
+                storage: "256 Go",
+                price: 885,
+                condition: "new",
+                description: "L’iPhone 16 Plus combine grand écran, autonomie et grande capacité de stockage.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_plus_yzzq6h.png"
+            },
+            "16-pro-128": {
+                name: "iPhone 16 Pro",
+                model: "16 Pro",
+                storage: "128 Go",
+                price: 970,
+                condition: "new",
+                description: "L’iPhone 16 Pro est un modèle premium qui offre de puissantes performances, une excellente qualité photo et une expérience haut de gamme.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_pro_leyrrr.png"
+            },
+            "16-pro-256": {
+                name: "iPhone 16 Pro",
+                model: "16 Pro",
+                storage: "256 Go",
+                price: 1050,
+                condition: "new",
+                description: "L’iPhone 16 Pro combine performances premium, qualité photo avancée et expérience haut de gamme. Avec 256 Go de stockage, il est adapté aux utilisateurs qui ont besoin de puissance et d’espace.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_16_pro_leyrrr.png"
+            },
+            "16-pro-max-256": {
+                name: "iPhone 16 Pro Max",
+                model: "16 Pro Max",
+                storage: "256 Go",
+                price: 1200,
+                condition: "new",
+                description: "L’iPhone 16 Pro Max est conçu pour ceux qui recherchent le meilleur en matière de puissance, de confort, d’autonomie et de photographie.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993175/iphone_16_pro_max_nm86vg.png"
+            },
+
+            // ==================== IPHONE 17 ====================
+            "17-air-256": {
+                name: "iPhone 17 Air",
+                model: "17 Air",
+                storage: "256 Go",
+                price: 1200,
+                condition: "new",
+                description: "L’iPhone 17 Air est un modèle ultra-fin et léger, alliant design élégant et performances modernes pour une utilisation quotidienne fluide. Son écran et son autonomie en font un compagnon idéal au quotidien.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1785413600/iphone_17_air_osyno2.png"
+            },
+            "17-pro-256": {
+                name: "iPhone 17 Pro",
+                model: "17 Pro",
+                storage: "256 Go",
+                price: 1450,
+                condition: "new",
+                description: "L’iPhone 17 Pro représente une expérience haut de gamme pensée pour les utilisateurs qui recherchent les performances les plus modernes, une excellente qualité photo et une expérience premium.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_17_pro_kz6wqg.png"
+            },
+            "17-pro-max-256": {
+                name: "iPhone 17 Pro Max",
+                model: "17 Pro Max",
+                storage: "256 Go",
+                price: 1600,
+                condition: "new",
+                description: "L’iPhone 17 Pro Max est destiné aux utilisateurs qui recherchent une expérience premium avec un grand écran, des performances exceptionnelles et une grande capacité de stockage.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993180/iphone_17_pro_max_zycojw.png"
+            },
+
+            // ==================== OCCASIONS ====================
+            "used-13-128": {
+                name: "iPhone 13",
+                model: "13",
+                storage: "128 Go",
+                price: 300,
+                condition: "used",
+                description: "Cet iPhone 13 d’occasion représente une excellente opportunité pour profiter des performances modernes, d’une très bonne qualité photo et d’une expérience fluide à un prix plus accessible. Chaque appareil d’occasion est contrôlé avant d’être proposé à la vente.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993133/iphone_13_ffs32s.png"
+            },
+            "used-13-pro-128": {
+                name: "iPhone 13 Pro",
+                model: "13 Pro",
+                storage: "128 Go",
+                price: 390,
+                condition: "used",
+                description: "Cet iPhone 13 Pro d’occasion est un excellent choix pour profiter d’un modèle premium avec de puissantes performances et une excellente qualité photo à un prix plus accessible.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993134/iphone_13_pro_oblinh.png"
+            },
+            "used-14-128": {
+                name: "iPhone 14",
+                model: "14",
+                storage: "128 Go",
+                price: 360,
+                condition: "used",
+                description: "Cet iPhone 14 d’occasion offre une expérience moderne, fluide et polyvalente. C’est un excellent choix pour bénéficier des performances et de la qualité d’un iPhone récent tout en profitant d’un prix plus accessible.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993136/iphone_14_c2wbeg.png"
+            },
+            "used-14-pro-128": {
+                name: "iPhone 14 Pro",
+                model: "14 Pro",
+                storage: "128 Go",
+                price: 490,
+                condition: "used",
+                description: "Cet iPhone 14 Pro d’occasion est destiné à ceux qui recherchent une expérience premium avec de puissantes performances et une excellente qualité photo.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993135/iphone_14_pro_ftanyo.png"
+            },
+            "used-15-128": {
+                name: "iPhone 15",
+                model: "15",
+                storage: "128 Go",
+                price: 500,
+                condition: "used",
+                description: "Cet iPhone 15 d’occasion permet de profiter d’un modèle moderne avec d’excellentes performances et une très bonne qualité photo à un prix plus accessible.",
+                image: "https://res.cloudinary.com/cznx5kq5/image/upload/v1784993154/iphone_15_aqsctf.png"
+            }
+        };
+
+        /*
+        ==================================================
+        RÉCUPÉRATION DU PRODUIT
+        ==================================================
+        */
+
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get("id");
+        const product = products[id];
+
+        if (!product) {
+            document.getElementById("productName").textContent = "Produit introuvable";
+            document.getElementById("productDescription").textContent = "Ce produit n'existe pas ou n'est plus disponible.";
+            document.getElementById("productPrice").textContent = "$0";
+            document.getElementById("productImage").style.display = "none";
+            document.getElementById("orderButton").style.display = "none";
+        }
+
+        /*
+        ==================================================
+        CALCUL DE LA REPRISE
+        ==================================================
+        */
+
+        const tradeValue = parseFloat(localStorage.getItem("bsmartTradeValue")) || 0;
+        const finalPrice = Math.max(0, product.price - tradeValue);
+        let quantity = 1;
+
+        if (product && product.condition === "used") {
+            quantity = 1;
+            document.getElementById("quantityOption").style.display = "none";
+            document.getElementById("quantitySummaryRow").style.display = "none";
+        }
+
+        /*
+        ==================================================
+        AFFICHAGE DU PRODUIT
+        ==================================================
+        */
+
+        if (product) {
+            document.getElementById("productName").textContent = product.name;
+            document.getElementById("breadcrumbProduct").textContent = product.name;
+            document.getElementById("productImage").src = product.image;
+            document.getElementById("productImage").alt = product.name;
+            document.getElementById("productDescription").textContent = product.description;
+            document.getElementById("summaryProduct").textContent = product.name;
+            document.getElementById("summaryCapacity").textContent = product.storage;
+            document.getElementById("originalPrice").textContent = tradeValue > 0 ? "Prix normal : $" + product.price.toLocaleString() : "";
+            document.getElementById("productPrice").textContent = "$" + finalPrice.toLocaleString();
+            document.getElementById("tradeNote").textContent = tradeValue > 0 ? "Crédit reprise déduit : -$" + tradeValue.toLocaleString() : "";
+        }
+
+        /*
+        ==================================================
+        QUANTITÉ
+        ==================================================
+        */
+
+        function changeQuantity(value) {
+            if (!product) return;
+            if (product.condition === "used") {
+                quantity = 1;
+                return;
+            }
+            quantity += value;
+            if (quantity < 1) quantity = 1;
+            document.getElementById("quantity").textContent = quantity;
+            document.getElementById("summaryQuantity").textContent = quantity;
+            updateTotal();
+        }
+
+        /*
+        ==================================================
+        TOTAL
+        ==================================================
+        */
+
+        function updateTotal() {
+            if (!product) return;
+            const total = Math.max(0, (product.price * quantity) - tradeValue);
+            document.getElementById("summaryPrice").textContent = "$" + total.toLocaleString();
+        }
+
+        updateTotal();
+
+        /*
+        ==================================================
+        COMMANDE
+        ==================================================
+        */
+
+        document.getElementById("orderButton").addEventListener("click", () => {
+            if (!product) return;
+            const total = Math.max(0, (product.price * quantity) - tradeValue);
+            const url = "commande.html?" +
+                "product=" + encodeURIComponent(product.name) +
+                "&capacity=" + encodeURIComponent(product.storage) +
+                "&quantity=" + encodeURIComponent(quantity) +
+                "&price=" + encodeURIComponent(total) +
+                "&originalPrice=" + encodeURIComponent(product.price * quantity) +
+                "&tradeValue=" + encodeURIComponent(tradeValue) +
+                "&condition=" + encodeURIComponent(product.condition);
+            window.location.href = url;
+        });
+    </script>
+
+</body>
+
+</html>

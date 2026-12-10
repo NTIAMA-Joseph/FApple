@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VTBGY600Z2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VTBGY600Z2');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue iPhone — FRANGLISH APPLE</title>
+  <meta property="og:title" content="Catalogue iPhone — FRANGLISH APPLE">
+  <meta property="og:description" content="Découvrez toute notre gamme d'iPhones disponibles à Kinshasa au meilleur prix.">
+  <meta property="og:image" content="https://res.cloudinary.com/cznx5kq5/image/upload/v1785276625/preview_msi7jk.jpg">
+  <meta property="og:type" content="website">
+
+  <style>
+    :root{
+      --black:#121428;
+      --black-2:#151A2B;
+      --gold:#D96C24;
+      --gold-light:#F6B56A;
+      --white:#ffffff;
+      --gray:#6F6F6F;
+      --soft:#FFF6EE;
+      --line:#E9E3D8;
+    }
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+    html{
+      scroll-behavior:smooth;
+    }
+    body{
+      font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background:#fff;
+      color:var(--black);
+    }
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+    button, input, select{
+      font:inherit;
+    }
+    button, select{
+      cursor:pointer;
+    }
+    .container{
+      width:min(1240px,calc(100% - 36px));
+      margin:auto;
+    }
+
+    /* ================= HEADER ================= */
+    .header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      height:72px;
+      background:rgba(255,255,255,.92);
+      backdrop-filter:blur(20px);
+      -webkit-backdrop-filter:blur(20px);
+      border-bottom:1px solid #eeeeee;
+    }
+    .nav{
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-size:21px;
+      font-weight:850;
+      letter-spacing:-.8px;
+    }
+    .logo img{
+      width:34px;
+      height:34px;
+      object-fit:contain;
+    }
+    .logo span{
+      color:var(--gold);
+    }
+    .menu{
+      display:flex;
+      gap:30px;
+    }
+    .menu a{
+      color:#666;
+      font-size:14px;
+      font-weight:600;
+    }
+    .menu a:hover, .menu a.active{
+      color:var(--black);
+    }
+
+    /* ================= HERO ================= */
+    .hero{
+      padding:82px 0 55px;
+      background:radial-gradient(circle at 50% 0%, rgba(217,169,40,.10), transparent 35%);
+    }
+    .eyebrow{
+      color:var(--gold);
+      font-size:12px;
+      font-weight:850;
+      letter-spacing:1.5px;
+      text-transform:uppercase;
+      margin-bottom:18px;
+    }
+    .hero h1{
+      max-width:850px;
+      font-size:clamp(44px,7vw,78px);
+      line-height:1;
+      letter-spacing:-5px;
+      margin-bottom:20px;
+    }
+    .hero h1 span{
+      color:var(--gold);
+    }
+    .hero p{
+      max-width:680px;
+      color:#777;
+      font-size:17px;
+      line-height:1.7;
+    }
+
+    /* ================= TRADE BANNER ================= */
+    .trade-banner{
+      display:none;
+      margin:0 auto 30px;
+      padding:22px 25px;
+      border-radius:20px;
+      background:var(--black);
+      color:white;
+      border:1px solid #222;
+    }
+    .trade-banner.active{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+    .trade-banner strong{
+      color:var(--gold-light);
+      font-size:22px;
+    }
+    .trade-banner p{
+      margin-top:4px;
+      color:#aaa;
+      font-size:13px;
+    }
+    .trade-reset{
+      border:1px solid #444;
+      background:transparent;
+      color:white;
+      padding:11px 16px;
+      border-radius:25px;
+      cursor:pointer;
+    }
+    .trade-reset:hover{
+      border-color:var(--gold);
+    }
+
+    /* ================= CONTROLS ================= */
+    .controls{
+      padding-bottom:35px;
+    }
+    .search-box{
+      position:relative;
+      margin-bottom:15px;
+    }
+    .search-box input{
+      width:100%;
+      height:58px;
+      border:1px solid #dedede;
+      border-radius:17px;
+      padding:0 20px;
+      outline:none;
+      font-size:15px;
+    }
+    .search-box input:focus{
+      border-color:var(--gold);
+      box-shadow:0 0 0 4px rgba(217,169,40,.12);
+    }
+    .filter-row{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:10px;
+    }
+    .filter-row select{
+      width:100%;
+      height:50px;
+      padding:0 14px;
+      border:1px solid #dedede;
+      border-radius:14px;
+      background:white;
+      outline:none;
+    }
+    .filter-row select:focus{
+      border-color:var(--gold);
+    }
+    .stock-summary{
+      display:flex;
+      justify-content:space-between;
+      margin-top:17px;
+      color:#777;
+      font-size:13px;
+    }
+
+    /* ================= PRODUCTS ================= */
+    .section{
+      padding-bottom:100px;
+    }
+    .section-header{
+      margin-bottom:22px;
+    }
+    .section-header h2{
+      font-size:30px;
+      letter-spacing:-1px;
+    }
+    .section-header p{
+      color:#777;
+      font-size:13px;
+      margin-top:4px;
+    }
+    .products-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+    .product-card{
+      display:flex;
+      flex-direction:column;
+      overflow:hidden;
+      background:white;
+      border:1px solid #e5e5e5;
+      border-radius:28px;
+      transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .product-card:hover{
+      transform:translateY(-6px);
+      border-color:#d7d7d7;
+      box-shadow:0 22px 55px rgba(0,0,0,.10);
+    }
+    .product-image{
+      position:relative;
+      height:330px;
+      padding:28px;
+      background:linear-gradient(145deg, #fafafa, #f1f1f3);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .product-image img{
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      transition:.3s;
+    }
+    .product-card:hover .product-image img{
+      transform:scale(1.04);
+    }
+    .product-info{
+      display:flex;
+      flex-direction:column;
+      flex:1;
+      padding:25px 25px 22px;
+    }
+    .product-name{
+      font-size:25px;
+      font-weight:800;
+      letter-spacing:-.7px;
+      margin-bottom:13px;
+    }
+    .product-condition{
+      color:#16823b;
+      font-size:13px;
+      font-weight:700;
+      margin-bottom:13px;
+    }
+    .product-condition.used{
+      color:#777;
+    }
+    .product-storage{
+      color:#777;
+      font-size:16px;
+      margin-bottom:28px;
+    }
+    .product-storage strong{
+      color:#111;
+    }
+    .product-bottom{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      margin-top:auto;
+    }
+    .price-area{
+      display:flex;
+      flex-direction:column;
+    }
+    .original-price{
+      color:#999;
+      font-size:13px;
+      text-decoration:line-through;
+      margin-bottom:3px;
+    }
+    .current-price{
+      color:var(--gold);
+      font-size:28px;
+      font-weight:850;
+    }
+    .trade-price{
+      display:block;
+      margin-top:5px;
+      color:var(--gold);
+      font-size:11px;
+      font-weight:800;
+    }
+    .view-button{
+      width:58px;
+      height:58px;
+      flex-shrink:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:50%;
+      background:var(--black);
+      color:white;
+      font-size:25px;
+      transition:.25s;
+    }
+    .view-button:hover{
+      background:var(--gold);
+      color:var(--black);
+      transform:scale(1.08);
+    }
+    .empty{
+      display:none;
+      padding:70px 20px;
+      text-align:center;
+      border:1px solid #e8e8e8;
+      border-radius:22px;
+    }
+    .empty h3{
+      margin-bottom:6px;
+    }
+    .empty p{
+      color:#777;
+    }
+
+    /* ================= FOOTER ================= */
+    footer{
+      padding:45px 0 25px;
+      background:var(--black-2);
+      color:white;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:2fr 1fr 1fr 1fr;
+      gap:35px;
+    }
+    .footer-logo{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-size:21px;
+      font-weight:850;
+    }
+    .footer-logo img{
+      width:34px;
+      height:34px;
+      object-fit:contain;
+    }
+    .footer-logo span{
+      color:var(--gold);
+    }
+    .footer-grid h4{
+      color:var(--gold-light);
+      margin-bottom:14px;
+    }
+    .footer-grid a, .footer-grid p{
+      display:block;
+      color:#999;
+      font-size:13px;
+      margin-bottom:8px;
+    }
+    .footer-grid a:hover{
+      color:var(--gold);
+    }
+    .footer-bottom{
+      margin-top:35px;
+      padding-top:20px;
+      border-top:1px solid #2d2d2d;
+      color:#777;
+      font-size:12px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media(max-width:1050px){
+      .products-grid{
+        grid-template-columns:repeat(3,1fr);
+      }
+    }
+    @media(max-width:800px){
+      .menu{
+        display:none;
+      }
+      .products-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+      .filter-row{
+        grid-template-columns:1fr 1fr;
+      }
+      .trade-banner.active{
+        align-items:flex-start;
+        flex-direction:column;
+      }
+    }
+    @media(max-width:560px){
+      .container{
+        width:min(100% - 28px,1240px);
+      }
+      .hero h1{
+        font-size:45px;
+        letter-spacing:-3px;
+      }
+      .products-grid{
+        gap:12px;
+      }
+      .product-image{
+        height:220px;
+        padding:14px;
+      }
+      .product-info{
+        padding:17px 15px 15px;
+      }
+      .product-name{
+        font-size:18px;
+      }
+      .product-condition{
+        font-size:11px;
+      }
+      .product-storage{
+        font-size:13px;
+        margin-bottom:22px;
+      }
+      .current-price{
+        font-size:21px;
+      }
+      .view-button{
+        width:44px;
+        height:44px;
+        font-size:19px;
+      }
+      .footer-grid{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container nav">
+    <a class='logo' href='../index.html'>
+      <img src="../images/logo.png" alt="FRANGLISH APPLE logo">
+      <span>FRANGLISH</span> APPLE
+    </a>
+    <nav class="menu">
+      <a href='../index.html'>Accueil</a>
+      <a class='active' href='catalogue.html'>iPhones</a>
+      <a href='reprise.html'>Contre-valeur</a>
+      <a href='contact.html'>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= MAIN ================= -->
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Trouvez votre <span>iPhone idéal.</span></h1>
+    <p>Découvrez nos iPhone neufs 100% originaux. Lorsque vous utilisez la contre-valeur, les prix affichés sont automatiquement réduits de la valeur de votre ou vos appareils.</p>
+  </div>
+</section>
+
+<div class="container">
+
+<div id="tradeBanner" class="trade-banner">
+  <div>
+    <strong id="tradeValue">$0</strong>
+    <p>de crédit contre-valeur déduit automatiquement du prix de l'iPhone choisi.</p>
+  </div>
+  <button class="trade-reset" onclick="clearTrade()">Annuler la contre-valeur</button>
+</div>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <div class="search-box">
+    <input type="search" id="search" placeholder="Rechercher un iPhone..." oninput="filterProducts()">
+  </div>
+  <div class="filter-row">
+    <select id="conditionFilter" onchange="filterProducts()">
+      <option value="all">Tous les iPhone</option>
+      <option value="new">Neufs scellés</option>
+      <option value="used">Occasions</option>
+    </select>
+    <select id="modelFilter" onchange="filterProducts()">
+      <option value="all">Tous les modèles</option>
+      <option value="XR">iPhone XR</option>
+      <option value="11">iPhone 11</option>
+      <option value="12">iPhone 12</option>
+      <option value="13">iPhone 13</option>
+      <option value="14">iPhone 14</option>
+      <option value="15">iPhone 15</option>
+      <option value="16">iPhone 16</option>
+      <option value="17">iPhone 17</option>
+    </select>
+    <select id="priceFilter" onchange="filterProducts()">
+      <option value="all">Tous les prix</option>
+      <option value="300">Moins de 300 $</option>
+      <option value="500">300 $ – 500 $</option>
+      <option value="800">500 $ – 800 $</option>
+      <option value="1200">800 $ – 1 200 $</option>
+      <option value="1600">Plus de 1 200 $</option>
+    </select>
+    <select id="sortFilter" onchange="filterProducts()">
+      <option value="default">Trier par défaut</option>
+      <option value="priceAsc">Prix croissant</option>
+      <option value="priceDesc">Prix décroissant</option>
+      <option value="name">Nom du modèle</option>
+    </select>
+  </div>
+  <div class="stock-summary">
+    <span id="stockCount">0 modèles disponibles</span>
+    <span>Qualité • confiance • satisfaction</span>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="section">
+  <div class="section-header">
+    <h2>Notre catalogue</h2>
+    <p>Neufs scellés et occasions disponibles</p>
+  </div>
+  <div class="products-grid" id="productsGrid"></div>
+  <div class="empty" id="empty">
+    <h3>Aucun iPhone trouvé</h3>
+    <p>Essayez une autre recherche ou modifiez vos filtres.</p>
+  </div>
+</section>
+
+</div>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo">
+        <img src="../images/logo.png" alt="Franglish Apple logo">
+        <span>FRANGLISH</span> APPLE
+      </div>
+      <p>Votre destination pour acheter votre iPhone 100% original en toute confiance.</p>
+    </div>
+    <div>
+      <h4>Boutique</h4>
+      <a href='catalogue.html'>Catalogue</a>
+      <a href='reprise.html'>Contre-valeur</a>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <a href='reprise.html'>Estimer mon iPhone</a>
+      <a href='contact.html'>Contact</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="https://wa.me/243821571098" onclick="gtag('event', 'click_whatsapp', {'event_category': 'engagement', 'event_label': 'WhatsApp Footer'});">WhatsApp</a>
+      <p>+243 821 571 098</p>
+      <p>Facebook / TikTok : FRANGLISH APPLE</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">© 2026 FRANGLISH APPLE. Tous droits réservés.</div>
+</footer>
+
+<script>
+// =====================================================
+// IMAGES DES IPHONES
+// =====================================================
+const PHONE_IMAGES = {
+  "XR": "../images/iphone_xr_uuy2mq.png",
+  "11": "../images/iphone_11_g9vtgb.png",
+  "11 Pro": "../images/iphone_11_pro_ppkjc3.png",
+  "11 Pro Max": "../images/iphone_11_pro_max_ym4vhv.png",
+  "12": "../images/iphone_12_fid58t.png",
+  "12 Pro": "../images/iphone_12_pro_iuiyez.png",
+  "12 Pro Max": "../images/iphone_12_pro_max_rqyiyk.png",
+  "13": "../images/iphone_13_ffs32s.png",
+  "13 Pro": "../images/iphone_13_pro_oblinh.png",
+  "13 Pro Max": "../images/iphone_13_pro_max_su0azc.png",
+  "14": "../images/iphone 14.jpg",
+  "14 Plus": "../images/iphone_14_plus_cuehql.png",
+  "14 Pro": "../images/iphone 14 pro.jpg",
+  "14 Pro Max": "../images/iphone_14_pro_max_jackct.png",
+  "15": "../images/iphone 15.jpg",
+  "15 Plus": "../images/iphone 15 plus.jpg",
+  "15 Pro": "../images/iphone 15 pro.jpg",
+  "15 Pro Max": "../images/iphone 15 pro max.jpg",
+  "16": "../images/iphone 16.jpg",
+  "16 Plus": "../images/iphone 16 plus noir.jpg",
+  "16 Pro": "../images/iphone 16 pro.jpg",
+  "16 Pro Max": "../images/iphone 16 pro max.jpg",
+  "17 Air": "../images/iphone 17 Air.jpg",
+  "17 Pro": "../images/iphone 17 pro.jpg",
+  "17 Pro Max": "../images/iphone 17 pro max.jpg"
+};
+
+// =====================================================
+// DESCRIPTIONS
+// =====================================================
+const DESCRIPTIONS = {
+  "xr": "L’iPhone XR est un modèle fiable et accessible, idéal pour profiter de l’expérience iPhone au quotidien.",
+  "11": "L’iPhone 11 est un excellent choix pour ceux qui recherchent un iPhone puissant, polyvalent et fiable.",
+  "11 Pro": "L’iPhone 11 Pro s’adresse aux utilisateurs qui recherchent un format premium et de très bonnes performances.",
+  "11 Pro Max": "L’iPhone 11 Pro Max combine puissance, autonomie et grand écran.",
+  "12": "L’iPhone 12 représente un excellent équilibre entre design moderne, performances et prix.",
+  "12 Pro": "L’iPhone 12 Pro est conçu pour les utilisateurs qui recherchent davantage de puissance et de photographie.",
+  "12 Pro Max": "L’iPhone 12 Pro Max offre une expérience haut de gamme avec un grand écran.",
+  "13": "L’iPhone 13 est un excellent choix pour profiter d’un iPhone moderne, rapide et durable.",
+  "13 Pro": "L’iPhone 13 Pro s’adresse aux utilisateurs qui recherchent des performances premium.",
+  "13 Pro Max": "L’iPhone 13 Pro Max offre une expérience premium complète.",
+  "14": "L’iPhone 14 est un smartphone moderne et polyvalent.",
+  "14 Plus": "L’iPhone 14 Plus est idéal pour les utilisateurs qui apprécient les grands écrans.",
+  "14 Pro": "L’iPhone 14 Pro est destiné aux utilisateurs exigeants.",
+  "14 Pro Max": "L’iPhone 14 Pro Max est l’un des modèles les plus complets de sa génération.",
+  "15": "L’iPhone 15 combine design moderne, performances et excellente expérience photo.",
+  "15 Plus": "L’iPhone 15 Plus est parfait pour les utilisateurs qui veulent un grand écran.",
+  "15 Pro": "L’iPhone 15 Pro est conçu pour les utilisateurs à la recherche de performances élevées.",
+  "15 Pro Max": "L’iPhone 15 Pro Max est un modèle haut de gamme.",
+  "16": "L’iPhone 16 offre une expérience moderne et puissante.",
+  "16 Plus": "L’iPhone 16 Plus offre un grand écran et une excellente autonomie.",
+  "16 Pro": "L’iPhone 16 Pro est destiné aux utilisateurs exigeants.",
+  "16 Pro Max": "L’iPhone 16 Pro Max représente une expérience haut de gamme complète.",
+  "17 Air": "L’iPhone 17 Air est un modèle ultra-fin et léger, alliant design élégant et performances modernes pour une utilisation quotidienne fluide.",
+  "17 Pro": "L’iPhone 17 Pro est conçu pour les utilisateurs qui recherchent une expérience premium.",
+  "17 Pro Max": "L’iPhone 17 Pro Max représente une expérience premium complète."
+};
+
+// =====================================================
+// PRODUITS
+// =====================================================
+const products = [
+  { id:"xr-64", model:"XR", name:"iPhone XR", storage:"64 Go", price:170, condition:"new", description:DESCRIPTIONS["xr"] },
+  { id:"xr-128", model:"XR", name:"iPhone XR", storage:"128 Go", price:190, condition:"new", description:DESCRIPTIONS["xr"] },
+  { id:"11-64", model:"11", name:"iPhone 11", storage:"64 Go", price:220, condition:"new", description:DESCRIPTIONS["11"] },
+  { id:"11-128", model:"11", name:"iPhone 11", storage:"128 Go", price:235, condition:"new", description:DESCRIPTIONS["11"] },
+  { id:"11-pro-64", model:"11", name:"iPhone 11 Pro", storage:"64 Go", price:260, condition:"new", description:DESCRIPTIONS["11 Pro"] },
+  { id:"11-pro-256", model:"11", name:"iPhone 11 Pro", storage:"256 Go", price:280, condition:"new", description:DESCRIPTIONS["11 Pro"] },
+  { id:"11-pro-max-64", model:"11", name:"iPhone 11 Pro Max", storage:"64 Go", price:290, condition:"new", description:DESCRIPTIONS["11 Pro Max"] },
+  { id:"11-pro-max-256", model:"11", name:"iPhone 11 Pro Max", storage:"256 Go", price:310, condition:"new", description:DESCRIPTIONS["11 Pro Max"] },
+  { id:"12-64", model:"12", name:"iPhone 12", storage:"64 Go", price:260, condition:"new", description:DESCRIPTIONS["12"] },
+  { id:"12-128", model:"12", name:"iPhone 12", storage:"128 Go", price:280, condition:"new", description:DESCRIPTIONS["12"] },
+  { id:"12-256", model:"12", name:"iPhone 12", storage:"256 Go", price:300, condition:"new", description:DESCRIPTIONS["12"] },
+  { id:"12-pro-128", model:"12", name:"iPhone 12 Pro", storage:"128 Go", price:350, condition:"new", description:DESCRIPTIONS["12 Pro"] },
+  { id:"12-pro-256", model:"12", name:"iPhone 12 Pro", storage:"256 Go", price:370, condition:"new", description:DESCRIPTIONS["12 Pro"] },
+  { id:"12-pro-max-128", model:"12", name:"iPhone 12 Pro Max", storage:"128 Go", price:400, condition:"new", description:DESCRIPTIONS["12 Pro Max"] },
+  { id:"12-pro-max-256", model:"12", name:"iPhone 12 Pro Max", storage:"256 Go", price:450, condition:"new", description:DESCRIPTIONS["12 Pro Max"] },
+  { id:"13-128", model:"13", name:"iPhone 13", storage:"128 Go", price:370, condition:"new", description:DESCRIPTIONS["13"] },
+  { id:"13-256", model:"13", name:"iPhone 13", storage:"256 Go", price:390, condition:"new", description:DESCRIPTIONS["13"] },
+  { id:"13-pro-128", model:"13", name:"iPhone 13 Pro", storage:"128 Go", price:470, condition:"new", description:DESCRIPTIONS["13 Pro"] },
+  { id:"13-pro-256", model:"13", name:"iPhone 13 Pro", storage:"256 Go", price:500, condition:"new", description:DESCRIPTIONS["13 Pro"] },
+  { id:"13-pro-max-128", model:"13", name:"iPhone 13 Pro Max", storage:"128 Go", price:570, condition:"new", description:DESCRIPTIONS["13 Pro Max"] },
+  { id:"13-pro-max-256", model:"13", name:"iPhone 13 Pro Max", storage:"256 Go", price:600, condition:"new", description:DESCRIPTIONS["13 Pro Max"] },
+  { id:"14-128", model:"14", name:"iPhone 14", storage:"128 Go", price:470, condition:"new", description:DESCRIPTIONS["14"] },
+  { id:"14-256", model:"14", name:"iPhone 14", storage:"256 Go", price:455, condition:"new", description:DESCRIPTIONS["14"] },
+  { id:"14-plus-128", model:"14", name:"iPhone 14 Plus", storage:"128 Go", price:500, condition:"new", description:DESCRIPTIONS["14 Plus"] },
+  { id:"14-plus-256", model:"14", name:"iPhone 14 Plus", storage:"256 Go", price:480, condition:"new", description:DESCRIPTIONS["14 Plus"] },
+  { id:"14-pro-128", model:"14", name:"iPhone 14 Pro", storage:"128 Go", price:580, condition:"new", description:DESCRIPTIONS["14 Pro"] },
+  { id:"14-pro-256", model:"14", name:"iPhone 14 Pro", storage:"256 Go", price:600, condition:"new", description:DESCRIPTIONS["14 Pro"] },
+  { id:"14-pro-max-128", model:"14", name:"iPhone 14 Pro Max", storage:"128 Go", price:620, condition:"new", description:DESCRIPTIONS["14 Pro Max"] },
+  { id:"14-pro-max-256", model:"14", name:"iPhone 14 Pro Max", storage:"256 Go", price:650, condition:"new", description:DESCRIPTIONS["14 Pro Max"] },
+  { id:"15-128", model:"15", name:"iPhone 15", storage:"128 Go", price:590, condition:"new", description:DESCRIPTIONS["15"] },
+  { id:"15-256", model:"15", name:"iPhone 15", storage:"256 Go", price:590, condition:"new", description:DESCRIPTIONS["15"] },
+  { id:"15-plus-128", model:"15", name:"iPhone 15 Plus", storage:"128 Go", price:610, condition:"new", description:DESCRIPTIONS["15 Plus"] },
+  { id:"15-plus-256", model:"15", name:"iPhone 15 Plus", storage:"256 Go", price:635, condition:"new", description:DESCRIPTIONS["15 Plus"] },
+  { id:"15-pro-128", model:"15", name:"iPhone 15 Pro", storage:"128 Go", price:740, condition:"new", description:DESCRIPTIONS["15 Pro"] },
+  { id:"15-pro-256", model:"15", name:"iPhone 15 Pro", storage:"256 Go", price:760, condition:"new", description:DESCRIPTIONS["15 Pro"] },
+  { id:"15-pro-max-256", model:"15", name:"iPhone 15 Pro Max", storage:"256 Go", price:800, condition:"new", description:DESCRIPTIONS["15 Pro Max"] },
+  { id:"16-128", model:"16", name:"iPhone 16", storage:"128 Go", price:760, condition:"new", description:DESCRIPTIONS["16"] },
+  { id:"16-plus-128", model:"16", name:"iPhone 16 Plus", storage:"128 Go", price:840, condition:"new", description:DESCRIPTIONS["16 Plus"] },
+  { id:"16-plus-256", model:"16", name:"iPhone 16 Plus", storage:"256 Go", price:885, condition:"new", description:DESCRIPTIONS["16 Plus"] },
+  { id:"16-pro-128", model:"16", name:"iPhone 16 Pro", storage:"128 Go", price:970, condition:"new", description:DESCRIPTIONS["16 Pro"] },
+  { id:"16-pro-256", model:"16", name:"iPhone 16 Pro", storage:"256 Go", price:1050, condition:"new", description:DESCRIPTIONS["16 Pro"] },
+  { id:"16-pro-max-256", model:"16", name:"iPhone 16 Pro Max", storage:"256 Go", price:1200, condition:"new", description:DESCRIPTIONS["16 Pro Max"] },
+  { id:"17-air-256", model:"17", name:"iPhone 17 Air", storage:"256 Go", price:1200, condition:"new", description:DESCRIPTIONS["17 Air"] },
+  { id:"17-pro-256", model:"17", name:"iPhone 17 Pro", storage:"256 Go", price:1450, condition:"new", description:DESCRIPTIONS["17 Pro"] },
+  { id:"17-pro-max-256", model:"17", name:"iPhone 17 Pro Max", storage:"256 Go", price:1600, condition:"new", description:DESCRIPTIONS["17 Pro Max"] },
+  // Occasions
+  { id:"used-13-128", model:"13", name:"iPhone 13", storage:"128 Go", price:300, condition:"used", description:"Cet iPhone 13 d'occasion constitue une excellente option pour profiter d'un iPhone moderne à un prix plus accessible." },
+  { id:"used-13-pro-128", model:"13", name:"iPhone 13 Pro", storage:"128 Go", price:390, condition:"used", description:"Cet iPhone 13 Pro d'occasion est un excellent choix pour profiter de performances premium à un prix plus accessible." },
+  { id:"used-14-128", model:"14", name:"iPhone 14", storage:"128 Go", price:360, condition:"used", description:"Cet iPhone 14 d'occasion permet de profiter d'un modèle moderne et polyvalent à un prix intéressant." },
+  { id:"used-14-pro-128", model:"14", name:"iPhone 14 Pro", storage:"128 Go", price:490, condition:"used", description:"Cet iPhone 14 Pro d'occasion offre une expérience premium à un prix plus accessible." },
+  { id:"used-15-128", model:"15", name:"iPhone 15", storage:"128 Go", price:500, condition:"used", description:"Cet iPhone 15 d'occasion est une excellente solution pour profiter d'un modèle récent et moderne à un prix plus accessible." }
+];
+
+// =====================================================
+// REPRISE
+// =====================================================
+let tradeValue = 0;
+
+function getTradeValue(){
+  const value = parseFloat(localStorage.getItem("bsmartTradeValue")) || 0;
+  return value;
+}
+
+// =====================================================
+// AFFICHAGE DES PRODUITS
+// =====================================================
+function displayProducts(list){
+  const grid = document.getElementById("productsGrid");
+  grid.innerHTML = "";
+  list.forEach(product => {
+    const netPrice = Math.max(0, product.price - tradeValue);
+    const image = PHONE_IMAGES[product.name.replace("iPhone ", "")];
+    const card = document.createElement("article");
+    card.className = "product-card";
+    let priceHTML = "";
+    if(tradeValue > 0){
+      priceHTML = `
+        <span class="original-price">Prix normal : $${product.price.toLocaleString()}</span>
+        <span class="current-price">$${netPrice.toLocaleString()}</span>
+        <span class="trade-price">Après déduction de votre reprise</span>
+      `;
+    }else{
+      priceHTML = `
+        ${product.oldPrice ? `<span class="original-price">$${product.oldPrice.toLocaleString()}</span>` : ""}
+        <span class="current-price">$${product.price.toLocaleString()}</span>
+      `;
+    }
+    card.innerHTML = `
+      <a href="produits.html?id=${product.id}&trade=${tradeValue > 0 ? "1" : "0"}" style="display:flex;flex-direction:column;height:100%;">
+        <div class="product-image">
+          <img src="${image}" alt="${product.name}" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">${product.name}</div>
+          <div class="product-condition ${product.condition === "used" ? "used" : ""}">
+            ${product.condition === "used" ? "✓ Occasion — contrôlé" : "✓ Neuf — carton scellé"}
+          </div>
+          <div class="product-storage">Capacité : <strong>${product.storage}</strong></div>
+          <div class="product-bottom">
+            <div class="price-area">${priceHTML}</div>
+            <span class="view-button">→</span>
+          </div>
+        </div>
+      </a>
+    `;
+    grid.appendChild(card);
+  });
+  document.getElementById("stockCount").textContent = list.length === 1 ? "1 modèle disponible" : `${list.length} modèles disponibles`;
+}
+
+// =====================================================
+// FILTRES
+// =====================================================
+function filterProducts(){
+  const search = document.getElementById("search").value.toLowerCase().trim();
+  const model = document.getElementById("modelFilter").value;
+  const condition = document.getElementById("conditionFilter").value;
+  const price = document.getElementById("priceFilter").value;
+  const sort = document.getElementById("sortFilter").value;
+
+  let filtered = products.filter(product => {
+    const text = `${product.name} ${product.storage}`.toLowerCase();
+    const matchSearch = !search || text.includes(search);
+    const matchModel = model === "all" || product.model === model;
+    const matchCondition = condition === "all" || product.condition === condition;
+    let matchPrice = true;
+    if(price === "300") matchPrice = product.price < 300;
+    else if(price === "500") matchPrice = product.price >= 300 && product.price <= 500;
+    else if(price === "800") matchPrice = product.price > 500 && product.price <= 800;
+    else if(price === "1200") matchPrice = product.price > 800 && product.price <= 1200;
+    else if(price === "1600") matchPrice = product.price > 1200;
+    return matchSearch && matchModel && matchCondition && matchPrice;
+  });
+
+  if(sort === "priceAsc") filtered.sort((a,b) => a.price - b.price);
+  if(sort === "priceDesc") filtered.sort((a,b) => b.price - a.price);
+  if(sort === "name") filtered.sort((a,b) => a.name.localeCompare(b.name));
+
+  displayProducts(filtered);
+  document.getElementById("empty").style.display = filtered.length === 0 ? "block" : "none";
+}
+
+// =====================================================
+// ANNULER LA REPRISE
+// =====================================================
+function clearTrade(){
+  localStorage.removeItem("bsmartTradeIns");
+  localStorage.removeItem("bsmartTradeValue");
+  localStorage.removeItem("bsmartTradeData");
+  window.location.href = "catalogue.html";
+}
+
+// =====================================================
+// INITIALISATION
+// =====================================================
+window.addEventListener("DOMContentLoaded", () => {
+  tradeValue = getTradeValue();
+  if(tradeValue > 0){
+    document.getElementById("tradeBanner").classList.add("active");
+    document.getElementById("tradeValue").textContent = "$" + tradeValue.toLocaleString();
+  }
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const type = urlParams.get("type");
+  if(type === "neuf") document.getElementById("conditionFilter").value = "new";
+  if(type === "occasion") document.getElementById("conditionFilter").value = "used";
+
+  filterProducts();
+});
+</script>
+</body>
+</html>
